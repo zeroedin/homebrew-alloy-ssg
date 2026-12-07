@@ -2,19 +2,19 @@ class AlloySsg < Formula
   desc "Fast, extensible static site generator built in Go"
   homepage "https://github.com/zeroedin/alloy"
   license :mit
-  version "0.10.0"
+  version "0.11.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/zeroedin/alloy/releases/download/v#{version}/alloy-darwin-arm64.tar.gz"
-      sha256 "a2c2a6f108decf65aa50a7cf0b744bcba8ac106c3dfb3cc6ee0a55a0a427cba0"
+      sha256 "6388fa363964f3aabe7b33607d85502dcfe7b5ee90fbfa7973709cf34f372484"
 
       def install
         bin.install "alloy-darwin-arm64" => "alloy"
       end
     else
       url "https://github.com/zeroedin/alloy/releases/download/v#{version}/alloy-darwin-amd64.tar.gz"
-      sha256 "681845ca33e95109ea64f1e684560cc7f03acc87b1c865593868ff0cd049397a"
+      sha256 "b1bffef8334760af5bb6aa69bc574e92fcd76742fdd15eab5a9138852be0d3fd"
 
       def install
         bin.install "alloy-darwin-amd64" => "alloy"
@@ -25,14 +25,14 @@ class AlloySsg < Formula
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/zeroedin/alloy/releases/download/v#{version}/alloy-linux-arm64.tar.gz"
-      sha256 "13211b6b296115e1764cf801eb3510282efb807127a04c4f50ae959a634642f6"
+      sha256 "6d2da451b4d5e36bbc1fbe9601a592eba2a053f50f979dc4d0dd7df6df9378d9"
 
       def install
         bin.install "alloy-linux-arm64" => "alloy"
       end
     else
       url "https://github.com/zeroedin/alloy/releases/download/v#{version}/alloy-linux-amd64.tar.gz"
-      sha256 "a5745055de86977fd363e422fbde7b6e5ed5a12db3c5fb56510c061a3aedb0a4"
+      sha256 "2748546d419d7844b4ef4b573e12c3b11117dfc9b525a58391c7bb3de0e7b635"
 
       def install
         bin.install "alloy-linux-amd64" => "alloy"
